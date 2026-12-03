@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Sice.Domain</RootNamespace>
+  </PropertyGroup>
+
+  <!--
+    Domain layer: pure business model. No EF Core, no ASP.NET, no UI.
+    This keeps the core rules portable and lets us migrate SQLite -> PostgreSQL
+    later without touching the domain.
+  -->
+
+</Project>
