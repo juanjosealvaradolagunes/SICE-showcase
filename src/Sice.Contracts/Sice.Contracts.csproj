@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Sice.Contracts</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Wire contracts shared by Server, Portal and Desktop. No behaviour, just shapes. -->
+
+</Project>
