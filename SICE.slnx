@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Sice.Application/Sice.Application.csproj" />
+    <Project Path="src/Sice.Contracts/Sice.Contracts.csproj" />
+    <Project Path="src/Sice.Domain/Sice.Domain.csproj" />
+    <Project Path="src/Sice.Infrastructure/Sice.Infrastructure.csproj" />
+    <Project Path="src/Sice.Server/Sice.Server.csproj" />
+    <Project Path="src/Sice.StudentPortal/Sice.StudentPortal.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Sice.Domain.Tests/Sice.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
