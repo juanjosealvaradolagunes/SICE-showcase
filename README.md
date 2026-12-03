@@ -73,6 +73,6 @@ This reduced version keeps real components of the .NET solution, including Razor
 
 ## Autor y licencia
 
-Juan Jose Alvarado Lagunes · [Portafolio](https://universotjsx.com) · [GitHub](https://github.com/juanjosealvaradolagunes) · LinkedIn: `[URL_LINKEDIN]`.
+Juan Jose Alvarado Lagunes · [Portafolio](https://universotjsx.com) · [GitHub](https://github.com/juanjosealvaradolagunes) · [LinkedIn](https://www.linkedin.com/in/juan-jose-alvarado-lagunes-16b56729b).
 
 Todos los derechos reservados. Los avisos institucionales se conservan para los componentes derivados. [Licencia](LICENSE) · [Avisos](AVISOS.md).
