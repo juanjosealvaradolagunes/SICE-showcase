@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Sice.Application</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sice.Domain\Sice.Domain.csproj" />
+    <ProjectReference Include="..\Sice.Contracts\Sice.Contracts.csproj" />
+  </ItemGroup>
+
+  <!-- Application layer: use-case abstractions. Depends on Domain + Contracts only. -->
+
+</Project>
