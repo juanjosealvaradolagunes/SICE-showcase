@@ -1,0 +1,10 @@
+@page "/confirmacion/{id:guid}"
+@model ConfirmacionModel
+@{ ViewData["Title"] = "Solicitud recibida"; }
+<h1>Solicitud recibida</h1>
+<section>
+    <h2>@Model.Alta.Curso.Nombre</h2>
+    <p>Alias registrado <strong>@Model.Alta.Alias</strong></p>
+    <p>Referencia <code>@Model.Alta.Id</code></p>
+    <a asp-page="/Index">Volver al catálogo</a>
+</section>

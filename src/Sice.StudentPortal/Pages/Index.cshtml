@@ -1,0 +1,64 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Inscripciones";
+    ViewData["PageId"] = "home";
+}
+
+<section class="hero">
+    <div class="shell hero__grid">
+        <div class="hero__content">
+            <p class="eyebrow">Portal de muestra</p>
+            <h1>Inscripción a talleres</h1>
+            <p class="hero__lead">Consulta el catálogo y reserva un lugar con un alias ficticio.</p>
+        </div>
+        <aside class="hero__aside" aria-label="Periodos disponibles">
+            <p class="eyebrow">Oferta disponible</p>
+            @if (Model.Periods.Count == 0)
+            {
+                <h2>Inscripciones temporalmente cerradas</h2>
+                <p>Control Escolar publicará aquí el siguiente periodo.</p>
+            }
+            else
+            {
+                var period = Model.Periods[0];
+                <h2>@period.Nombre</h2>
+                <dl class="period-facts">
+                    <div><dt>Ciclo</dt><dd>@period.CicloEscolar</dd></div>
+                    <div><dt>Vigencia</dt><dd>@period.FechaInicio.ToString("dd MMM") — @period.FechaFin.ToString("dd MMM yyyy")</dd></div>
+                </dl>
+                <a class="text-link" href="#talleres">Consultar talleres <span aria-hidden="true">→</span></a>
+            }
+        </aside>
+    </div>
+</section>
+
+
+<div class="catalogo" id="talleres">
+@foreach (var item in Model.Cursos)
+{
+    <article>
+        <small>@item.Curso.Descripcion · @item.Curso.Duracion @item.Curso.UnidadDuracion</small>
+        <h2>@item.Curso.Nombre</h2>
+        <p>Lugares disponibles <strong>@item.Libres</strong></p>
+    </article>
+}
+</div>
+<section>
+    <h2>Solicitar un lugar</h2>
+    <p>Usa un alias inventado. Los registros se borran al reiniciar la demo.</p>
+    <form method="post">
+        <div asp-validation-summary="All" role="alert"></div>
+        <label asp-for="Codigo">Curso</label>
+        <select asp-for="Codigo" required>
+            <option value="">Elige un taller</option>
+            @foreach (var item in Model.Cursos)
+            {
+                <option value="@item.Curso.Clave" disabled="@(item.Libres == 0)">@item.Curso.Nombre</option>
+            }
+        </select>
+        <label asp-for="Alias">Alias ficticio</label>
+        <input asp-for="Alias" required minlength="2" maxlength="24" autocomplete="off" placeholder="Ej. Nube Azul">
+        <button>Enviar solicitud</button>
+    </form>
+</section>
